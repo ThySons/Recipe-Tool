@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(copy \"C:\\\\Users\\\\Mike\\\\Desktop\\\\Recipe Tool\\\\Soft Sourdough Dinner Rolls Recipe.pdf\" \"C:\\\\Users\\\\Mike\\\\Desktop\\\\Recipe Tool\\\\input\")",
+      "Bash(pip install:*)",
+      "Bash(python recipe_converter.py:*)",
+      "Bash(python -c:*)",
+      "Bash(where:*)",
+      "Bash(winget install:*)",
+      "Bash(copy \"C:\\\\Users\\\\Mike\\\\Desktop\\\\Recipe Tool\\\\Black Bean Brownies \\(print pdf\\).pdf\" \"C:\\\\Users\\\\Mike\\\\Desktop\\\\Recipe Tool\\\\input\")",
+      "Bash(python:*)"
+    ]
+  }
+}
